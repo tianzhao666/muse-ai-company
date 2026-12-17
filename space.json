@@ -1,0 +1,8 @@
+{
+  "description": "An AI company headquarters space where the user is the boss, Muse is the secretary dispatching work to AI employees across departments, with 2D and 3D office patrol views showing what each employee is doing.",
+  "entry": "client/dist/index.html",
+  "name": "AI公司",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "aigong-si"
+}
